@@ -5,12 +5,15 @@
 
 An interactive, offline-first **3D Science Learning Platform** for children aged **6–12**, combining real-time 3D scientific simulations, safe guided real-world experiments, gamified discovery missions, a personal Science Journal, and a privacy-first Parent Dashboard.
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?logo=vercel&logoColor=white)](https://wonderlab-gamma.vercel.app)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![Three.js](https://img.shields.io/badge/Three.js-3D_Labs-000000?logo=three.js&logoColor=white)](https://threejs.org/)
 [![Languages](https://img.shields.io/badge/Languages-English_%7C_%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-10b981)](#-international-contributions--translations)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
+### 🌐 [Try WonderLab Live → https://wonderlab-gamma.vercel.app](https://wonderlab-gamma.vercel.app)
 
 </div>
 
