@@ -1,6 +1,8 @@
 <div align="center">
 
-# 🔬 WonderLab
+<img src="public/logo.svg" alt="WonderLab Logo" width="96" height="96" />
+
+# WonderLab
 ### **Play. Experiment. Discover. Become a Scientist.**
 
 An interactive, offline-first **3D Science Learning Platform** for children aged **6–12**, combining real-time 3D scientific simulations, safe guided real-world experiments, gamified discovery missions, a personal Science Journal, and a privacy-first Parent Dashboard.

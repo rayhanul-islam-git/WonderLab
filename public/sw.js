@@ -1,5 +1,5 @@
-const CACHE_NAME = 'wonderlab-offline-v1';
-const STATIC_ASSETS = ['/', '/index.html', '/manifest.json', '/icon.svg'];
+const CACHE_NAME = 'wonderlab-offline-v2';
+const STATIC_ASSETS = ['/', '/index.html', '/manifest.json', '/logo.svg'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

@@ -15,6 +15,7 @@ import { useWonderLabStore } from '../store/useWonderLabStore';
 import { AVATARS, getRankForChild } from '../data/labsData';
 import { localize, UI_STRINGS } from '../i18n/translations';
 import type { NavSection } from '../types/wonderlab';
+import { WonderLabLogo } from './WonderLabLogo';
 
 export function Navbar() {
   const {
@@ -52,13 +53,11 @@ export function Navbar() {
         <button
           type="button"
           onClick={() => setActiveSection('universe')}
-          className="flex items-center gap-2.5 text-left"
+          className="flex items-center gap-2.5 text-left transition-transform hover:scale-[1.02]"
         >
-          <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-gradient-to-br from-sky-500 via-indigo-500 to-emerald-500 text-xl shadow-md shadow-sky-500/20">
-            🔬
-          </div>
+          <WonderLabLogo size={42} />
           <div>
-            <div className="font-display text-lg font-bold leading-tight text-slate-900 dark:text-white">
+            <div className="bg-gradient-to-r from-sky-600 via-indigo-600 to-emerald-600 bg-clip-text font-display text-xl font-bold leading-tight text-transparent dark:from-sky-400 dark:via-indigo-400 dark:to-emerald-400">
               {localize(language, UI_STRINGS.appName)}
             </div>
             <div className="hidden text-[11px] font-medium text-slate-500 dark:text-slate-400 sm:block">
